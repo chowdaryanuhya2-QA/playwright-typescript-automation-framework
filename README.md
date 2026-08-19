@@ -77,5 +77,5 @@ Every push and pull request to `main` runs the full suite (UI across the Playwri
 
 ## Author
 
-**Anuhya T** — Senior QA Automation Engineer / SDET
-[GitHub](https://github.com/chowdaryanuhya2-QA) · anuhyav04@gmail.com
+**Anuhya Chowdary** — Senior QA Automation Engineer / SDET
+[GitHub](https://github.com/chowdaryanuhya2-QA) · [LinkedIn](https://www.linkedin.com/in/anuhya-chowdary-testing/) · chowdaryanuhya2@gmail.com
